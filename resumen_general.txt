@@ -1,0 +1,5 @@
+RESUMEN GENERAL SYNAPSE GAME
+----------------------------
+Total de partidas: 50
+Total de jugadores distintos: 8
+Puntuación media global: 268.2
